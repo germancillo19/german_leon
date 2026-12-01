@@ -22,7 +22,9 @@ Network & Communications Engineer · Cybersecurity · Founder of Mercurio Servic
 
 ## 🧭 My story, in short
 
-I'm from **Arequipa** and studied Network and Communications Administration at **TECSUP**. Since then I've spent about five years doing the part of IT most people never see: pulling cable, configuring firewalls, labeling patch panels and writing the reports that get a project approved.
+I was born in **Cusco** and went to the **Colegio Salesiano** until 1999. In 2003 I moved to **New York** with my family. That's where English became my second native language, and where I learned to work hard: I had jobs at **Herbert Suezholtz**, **Dunkin' Donuts** and **RadioShack**, while studying **Engineering Science at Westchester Community College**.
+
+In 2011 I came back to Peru. Since then I've worked for several companies in IT, telecom and security, and while working I also studied **Network and Communications Administration at TECSUP**. Today I'm based in **Arequipa**, doing the part of IT most people never see: pulling cable, configuring firewalls, labeling patch panels and writing the reports that get a project approved.
 
 Today most of my time goes to something I genuinely care about: the **digital transformation of public healthcare in the Ica region**. With AJM Ingenieros, I work on the telecom infrastructure of **5 public hospitals and 144 health posts**. When an emergency room loses its network, patients wait. That's why I'm obsessive about documentation and standards.
 

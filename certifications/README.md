@@ -38,6 +38,8 @@
 ## Education
 
 - **Professional Technician in Network and Communications Administration**, TECSUP Arequipa
+- **Engineering Science**, Westchester Community College (New York, USA)
+- **Secondary school**, Colegio Salesiano, Cusco (until 1999)
 
 ---
 
