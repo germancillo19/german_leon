@@ -59,3 +59,7 @@ Plus **144 primary-care health posts (postas)** in the five provinces.
 `Structured cabling` `TIA-606-B` `Wi-Fi design` `Connectivity audit` `Excel dashboards` `Budget audit` `Metrados` `Public procurement` `Technical writing` `Zabbix`
 
 > 🔒 Exact budget figures, report contents and network addressing are confidential and not published.
+
+---
+
+<sub>👤 **Germán León Galdos** · [✉️ german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) · [💼 LinkedIn](https://www.linkedin.com/in/german-leon-7b19a3a8) · [🏅 Credly](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) · [🌐 Website](https://germancillo19.github.io/german_leon/)</sub>

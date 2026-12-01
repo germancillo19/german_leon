@@ -31,3 +31,7 @@ Mid-sized organizations in southern Peru face the same threats as large companie
 ## 🧠 Skills demonstrated
 
 `Cybersecurity strategy` `SOC design` `Fortinet` `Business planning` `Sector analysis`
+
+---
+
+<sub>👤 **Germán León Galdos** · [✉️ german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) · [💼 LinkedIn](https://www.linkedin.com/in/german-leon-7b19a3a8) · [🏅 Credly](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) · [🌐 Website](https://germancillo19.github.io/german_leon/)</sub>

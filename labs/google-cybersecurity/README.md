@@ -63,3 +63,7 @@ These are the practical labs I completed during the **Google Cybersecurity Profe
 ## 🔗 How I apply this at work
 
 In real projects I bring these skills to **hospital networks**: segmenting clinical and administrative traffic, configuring FortiGate policies and planning a regional SOC ([project 04](../../projects/04-managed-soc-plan/)).
+
+---
+
+<sub>👤 **Germán León Galdos** · [✉️ german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) · [💼 LinkedIn](https://www.linkedin.com/in/german-leon-7b19a3a8) · [🏅 Credly](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) · [🌐 Website](https://germancillo19.github.io/german_leon/)</sub>

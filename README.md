@@ -9,9 +9,9 @@ Network & Communications Engineer · Cybersecurity · Founder of Mercurio Servic
 
 📍 Arequipa ⇄ Ica, Peru · 🌎 Open to remote work (Peru & worldwide)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20talk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Write%20me-D14836?logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
-[![Credly](https://img.shields.io/badge/Credly-My%20badges-FF6B00?logo=credly&logoColor=white)](https://www.credly.com/users/YOUR-CREDLY)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20talk-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/german-leon-7b19a3a8)
+[![Email](https://img.shields.io/badge/Email-german.leon@tecsup.edu.pe-D14836?logo=gmail&logoColor=white)](mailto:german.leon@tecsup.edu.pe)
+[![Credly](https://img.shields.io/badge/Credly-My%20badges-FF6B00?logo=credly&logoColor=white)](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly)
 [![Website](https://img.shields.io/badge/Portfolio-Visit-2ea44f?logo=github)](https://germancillo19.github.io/german_leon/)
 
 🇬🇧 English · [🇵🇪 Léelo en español](README.es.md)
@@ -88,7 +88,14 @@ Full table with dates → **[certifications/](certifications/)**
 ## 📫 Let's work together
 
 I'm open to roles in **networking & telecom, cybersecurity, ICT projects and bilingual IT support**, remote or on-site in southern Peru.
-If you have a network that needs order, a hospital that needs connectivity or a team that needs a bilingual engineer, **[write me](mailto:YOUR-EMAIL@example.com)**.
+If you have a network that needs order, a hospital that needs connectivity or a team that needs a bilingual engineer, **[write me](mailto:german.leon@tecsup.edu.pe)**.
+
+| | |
+|---|---|
+| ✉️ Email | [german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) |
+| 💼 LinkedIn | [linkedin.com/in/german-leon-7b19a3a8](https://www.linkedin.com/in/german-leon-7b19a3a8) |
+| 🏅 Credly | [My verified badges](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) |
+| 🌐 Website | [germancillo19.github.io/german_leon](https://germancillo19.github.io/german_leon/) |
 
 <div align="center">
 

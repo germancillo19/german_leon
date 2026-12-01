@@ -33,3 +33,7 @@ A quick reference to the standards I apply in healthcare telecom projects.
 | **OSCE / RNP** | State procurement supervision and the National Supplier Registry |
 
 > Always check the latest version of each standard before using it on a project.
+
+---
+
+<sub>👤 **Germán León Galdos** · [✉️ german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) · [💼 LinkedIn](https://www.linkedin.com/in/german-leon-7b19a3a8) · [🏅 Credly](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) · [🌐 Website](https://germancillo19.github.io/german_leon/)</sub>

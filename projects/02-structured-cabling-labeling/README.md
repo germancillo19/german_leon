@@ -36,3 +36,7 @@ I wrote a Python tool that generates and validates these labels in bulk from a C
 ## 🧠 Skills demonstrated
 
 `TIA-606-B` `CAT6A` `Documentation` `Standardization` `Python automation`
+
+---
+
+<sub>👤 **Germán León Galdos** · [✉️ german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) · [💼 LinkedIn](https://www.linkedin.com/in/german-leon-7b19a3a8) · [🏅 Credly](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) · [🌐 Website](https://germancillo19.github.io/german_leon/)</sub>

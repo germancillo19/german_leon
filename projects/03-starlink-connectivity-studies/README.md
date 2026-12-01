@@ -27,3 +27,7 @@ Industrial plants outside the city often have weak or no fixed broadband. Operat
 ## 🧠 Skills demonstrated
 
 `Satellite connectivity` `Starlink` `Site survey` `CAT6A` `Budgeting` `Client proposals`
+
+---
+
+<sub>👤 **Germán León Galdos** · [✉️ german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) · [💼 LinkedIn](https://www.linkedin.com/in/german-leon-7b19a3a8) · [🏅 Credly](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) · [🌐 Website](https://germancillo19.github.io/german_leon/)</sub>

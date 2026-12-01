@@ -9,6 +9,11 @@ Ingeniero de Redes y Comunicaciones · Ciberseguridad · Fundador de Mercurio Se
 
 📍 Arequipa ⇄ Ica, Perú · 🌎 Disponible para trabajo remoto
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Germán%20León-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/german-leon-7b19a3a8)
+[![Email](https://img.shields.io/badge/Email-german.leon@tecsup.edu.pe-D14836?logo=gmail&logoColor=white)](mailto:german.leon@tecsup.edu.pe)
+[![Credly](https://img.shields.io/badge/Credly-Ver%20insignias-FF6B00?logo=credly&logoColor=white)](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly)
+[![Website](https://img.shields.io/badge/Web-Portafolio-2ea44f?logo=github)](https://germancillo19.github.io/german_leon/)
+
 [🇬🇧 Read in English](README.md) · 🇵🇪 Español
 
 </div>
@@ -69,7 +74,14 @@ Detalle con fechas → **[certifications/](certifications/)**
 ## 📫 Trabajemos juntos
 
 Busco puestos en **redes y telecomunicaciones, ciberseguridad, proyectos TIC y soporte TI bilingüe**, en remoto o presencial en el sur del Perú.
-Si tienes una red que necesita orden, un hospital que necesita conectividad o un equipo que necesita un ingeniero bilingüe, **[escríbeme](mailto:YOUR-EMAIL@example.com)**.
+Si tienes una red que necesita orden, un hospital que necesita conectividad o un equipo que necesita un ingeniero bilingüe, **[escríbeme](mailto:german.leon@tecsup.edu.pe)**.
+
+| | |
+|---|---|
+| ✉️ Correo | [german.leon@tecsup.edu.pe](mailto:german.leon@tecsup.edu.pe) |
+| 💼 LinkedIn | [linkedin.com/in/german-leon-7b19a3a8](https://www.linkedin.com/in/german-leon-7b19a3a8) |
+| 🏅 Credly | [Mis insignias verificadas](https://www.credly.com/users/german-leon.ca4ab2c4/badges/credly) |
+| 🌐 Web | [germancillo19.github.io/german_leon](https://germancillo19.github.io/german_leon/) |
 
 <div align="center">
 
