@@ -22,7 +22,7 @@ Network & Communications Engineer · Cybersecurity · Founder of Mercurio Servic
 
 ## 🧭 My story, in short
 
-I was born in **Cusco** and went to the **Colegio Salesiano** until 1999. In 2003 I moved to **New York** with my family. That's where English became my second native language, and where I learned to work hard: I had jobs at **Herbert Suezholtz**, **Dunkin' Donuts** and **RadioShack**, while studying **Engineering Science at Westchester Community College**.
+I was born in **Cusco** and went to the **Colegio Salesiano** until 1999. In 2003 I moved to **New York** with my family. That's where English became my second native language, and where I learned to work hard: I had jobs at **Herbert Suesholtz**, **Dunkin' Donuts** and **RadioShack**, while studying **Engineering Science at Westchester Community College**.
 
 In 2011 I came back to Peru. Since then I've worked for several companies in IT, telecom and security, and while working I also studied **Network and Communications Administration at TECSUP**. Today I'm based in **Arequipa**, doing the part of IT most people never see: pulling cable, configuring firewalls, labeling patch panels and writing the reports that get a project approved.
 

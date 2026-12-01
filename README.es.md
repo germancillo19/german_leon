@@ -22,7 +22,7 @@ Ingeniero de Redes y Comunicaciones · Ciberseguridad · Fundador de Mercurio Se
 
 ## 🧭 Mi historia, en corto
 
-Nací en **Cusco** y estudié en el **Colegio Salesiano** hasta 1999. En 2003 me mudé a **Nueva York** con mi familia. Ahí el inglés se volvió mi segunda lengua materna, y ahí aprendí a trabajar duro: trabajé en **Herbert Suezholtz**, **Dunkin' Donuts** y **RadioShack** mientras estudiaba **Ciencias de Ingeniería en Westchester Community College**.
+Nací en **Cusco** y estudié en el **Colegio Salesiano** hasta 1999. En 2003 me mudé a **Nueva York** con mi familia. Ahí el inglés se volvió mi segunda lengua materna, y ahí aprendí a trabajar duro: trabajé en **Herbert Suesholtz**, **Dunkin' Donuts** y **RadioShack** mientras estudiaba **Ciencias de Ingeniería en Westchester Community College**.
 
 En 2011 volví al Perú. Desde entonces he trabajado en varias empresas de TI, telecomunicaciones y seguridad, y mientras trabajaba también estudié **Administración de Redes y Comunicaciones en TECSUP**. Hoy vivo en **Arequipa** y hago la parte de TI que casi nadie ve: tender cable, configurar firewalls, etiquetar patch panels y redactar los informes con los que se aprueba un proyecto.
 
