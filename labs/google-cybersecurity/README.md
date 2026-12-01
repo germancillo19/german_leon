@@ -58,7 +58,7 @@ These are the practical labs I completed during the **Google Cybersecurity Profe
 
 ## 🧠 Skills from these labs
 
-`NIST CSF` `Incident response` `Packet analysis` `SQL` `Python` `Regex` `Access control` `Compliance (PCI DSS, GDPR)`
+`NIST CSF` `Incident response` `Splunk` `Google Chronicle` `tcpdump` `Packet analysis` `SQL` `Python` `Regex` `Access control` `Compliance (PCI DSS, GDPR)`
 
 ## 🔗 How I apply this at work
 

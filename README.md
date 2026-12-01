@@ -65,7 +65,9 @@ And outside the server room, I teach English part-time. Teaching made me a bette
 |---|---|
 | **Networking** | Cisco (CCNA-level), VLANs, SD-WAN, Huawei AirEngine Wi-Fi, fiber, Starlink |
 | **Security** | Fortinet FortiGate (NSE 4), firewall policy, VPN, segmentation, NIST CSF, incident response |
+| **SIEM & analysis** | Splunk, Google Chronicle, tcpdump, Kali Linux |
 | **Monitoring** | Zabbix, KPI dashboards |
+| **Support & ticketing** | Zendesk (certified), Tier 2 troubleshooting, escalations |
 | **Infrastructure** | CAT6A cabling, data centers (TIA-942-B), IP CCTV, IP telephony |
 | **Cloud & identity** | Microsoft 365, Entra ID |
 | **Code & data** | Python, SQL, regex, advanced Excel |

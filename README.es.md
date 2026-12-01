@@ -59,6 +59,20 @@ Y fuera del cuarto de comunicaciones, enseño inglés a tiempo parcial. Enseñar
 
 ---
 
+## 🧰 Mis herramientas
+
+| Área | Con qué trabajo |
+|---|---|
+| **Redes** | Cisco, VLAN, SD-WAN, Wi-Fi Huawei AirEngine, fibra, Starlink |
+| **Seguridad** | Fortinet FortiGate (NSE 4), VPN, segmentación, NIST CSF |
+| **SIEM y análisis** | Splunk, Google Chronicle, tcpdump, Kali Linux |
+| **Monitoreo** | Zabbix, dashboards de KPI |
+| **Soporte y ticketing** | Zendesk (certificado), soporte nivel 2, escalamientos |
+| **Código y datos** | Python, SQL, Excel avanzado |
+| **Gestión** | PMBOK® 8.ª ed., metrados, presupuestos, OSCE/RNP |
+
+---
+
 ## 🎓 Lo que he estudiado
 
 Detalle con fechas → **[certifications/](certifications/)**
