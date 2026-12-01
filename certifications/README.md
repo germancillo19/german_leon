@@ -29,6 +29,12 @@
 | IT Essentials: PC Hardware and Software | Cisco Networking Academy | Aug 2020 |
 | Get Connected | Cisco Networking Academy | Dec 2020 |
 
+## Customer Service
+
+| Certification / Program | Issuing body | Date |
+|---|---|---|
+| Zendesk Customer Service Professional Certificate | Zendesk / LinkedIn Learning | Dec 2026 |
+
 ## Languages & Teaching
 
 | Certification / Program | Issuing body |

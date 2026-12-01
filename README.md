@@ -67,7 +67,7 @@ And outside the server room, I teach English part-time. Teaching made me a bette
 | **Security** | Fortinet FortiGate (NSE 4), firewall policy, VPN, segmentation, NIST CSF, incident response |
 | **SIEM & analysis** | Splunk, Google Chronicle, tcpdump, Kali Linux |
 | **Monitoring** | Zabbix, KPI dashboards |
-| **Support & ticketing** | Zendesk (certified), Tier 2 troubleshooting, escalations |
+| **Support & ticketing** | Zendesk (Customer Service Professional Certificate), Tier 2 troubleshooting, escalations |
 | **Infrastructure** | CAT6A cabling, data centers (TIA-942-B), IP CCTV, IP telephony |
 | **Cloud & identity** | Microsoft 365, Entra ID |
 | **Code & data** | Python, SQL, regex, advanced Excel |
@@ -79,7 +79,7 @@ And outside the server room, I teach English part-time. Teaching made me a bette
 
 Full table with dates → **[certifications/](certifications/)**
 
-`PMBOK® 8th Ed. (19/20)` `Fortinet NSE 4` `Fortinet Certified Fundamentals` `Google Cybersecurity` `Cisco CCNAv7` `Google IT Support` `Google AI Essentials` `PCAP Python` `Cisco IT Essentials` `Intro to IoT` `TEFL`
+`PMBOK® 8th Ed. (19/20)` `Fortinet NSE 4` `Fortinet Certified Fundamentals` `Google Cybersecurity` `Cisco CCNAv7` `Google IT Support` `Google AI Essentials` `PCAP Python` `Cisco IT Essentials` `Intro to IoT` `Zendesk Customer Service` `TEFL`
 
 ---
 

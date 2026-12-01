@@ -67,7 +67,7 @@ Y fuera del cuarto de comunicaciones, enseño inglés a tiempo parcial. Enseñar
 | **Seguridad** | Fortinet FortiGate (NSE 4), VPN, segmentación, NIST CSF |
 | **SIEM y análisis** | Splunk, Google Chronicle, tcpdump, Kali Linux |
 | **Monitoreo** | Zabbix, dashboards de KPI |
-| **Soporte y ticketing** | Zendesk (certificado), soporte nivel 2, escalamientos |
+| **Soporte y ticketing** | Zendesk (Customer Service Professional Certificate), soporte nivel 2, escalamientos |
 | **Código y datos** | Python, SQL, Excel avanzado |
 | **Gestión** | PMBOK® 8.ª ed., metrados, presupuestos, OSCE/RNP |
 
@@ -77,7 +77,7 @@ Y fuera del cuarto de comunicaciones, enseño inglés a tiempo parcial. Enseñar
 
 Detalle con fechas → **[certifications/](certifications/)**
 
-`PMBOK® 8.ª ed. (19/20)` `Fortinet NSE 4` `Fortinet Certified Fundamentals` `Google Cybersecurity` `Cisco CCNAv7` `Google IT Support` `Google AI Essentials` `PCAP Python` `Cisco IT Essentials` `Intro to IoT` `TEFL`
+`PMBOK® 8.ª ed. (19/20)` `Fortinet NSE 4` `Fortinet Certified Fundamentals` `Google Cybersecurity` `Cisco CCNAv7` `Google IT Support` `Google AI Essentials` `PCAP Python` `Cisco IT Essentials` `Intro to IoT` `Zendesk Customer Service` `TEFL`
 
 ---
 
