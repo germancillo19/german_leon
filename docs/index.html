@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Germán León Galdos · Network & Communications Engineer</title>
+<meta name="description" content="Network & Communications Engineer building connectivity for public hospitals in southern Peru. Cybersecurity, structured cabling, satellite links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d1b24; --panel:#12252f; --line:#1f3a47; --text:#e6eef2; --muted:#8fa7b3;
+    --accent:#2fd1a6; --accent2:#f2a541; --mono:'IBM Plex Mono',monospace; --sans:'IBM Plex Sans',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;font-size:17px}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;background:rgba(13,27,36,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+  nav .brand{font-family:var(--mono);font-weight:600;color:var(--text)}
+  nav .links a{margin-left:22px;color:var(--muted);font-size:15px}
+  nav .links a:hover{color:var(--accent)}
+  .lang{font-family:var(--mono);font-size:13px;border:1px solid var(--line);background:none;color:var(--muted);padding:4px 10px;border-radius:4px;cursor:pointer;margin-left:22px}
+  .lang:hover{color:var(--accent);border-color:var(--accent)}
+
+  header{padding:90px 0 70px}
+  .tag{display:inline-block;font-family:var(--mono);font-size:14px;color:var(--bg);background:var(--accent2);padding:6px 12px;border-radius:3px;letter-spacing:.5px;margin-bottom:28px}
+  h1{font-size:clamp(34px,5.5vw,56px);line-height:1.1;font-weight:700;margin-bottom:22px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{font-size:20px;color:var(--muted);max-width:680px;margin-bottom:34px}
+  .btns a{display:inline-block;padding:12px 22px;border-radius:4px;font-weight:500;margin:0 10px 10px 0}
+  .btn-main{background:var(--accent);color:var(--bg)} .btn-main:hover{text-decoration:none;filter:brightness(1.08)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)} .btn-ghost:hover{border-color:var(--accent);text-decoration:none}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:90px}
+  .stat{background:var(--panel);padding:24px}
+  .stat b{display:block;font-family:var(--mono);font-size:34px;color:var(--accent)}
+  .stat span{color:var(--muted);font-size:14px}
+
+  section{padding:0 0 90px}
+  .eyebrow{font-family:var(--mono);color:var(--accent2);font-size:14px;margin-bottom:10px}
+  h2{font-size:32px;margin-bottom:24px}
+  .story p{max-width:720px;margin-bottom:18px;color:#cbd8de}
+  .quote{border-left:3px solid var(--accent);padding:8px 0 8px 20px;font-size:22px;margin:30px 0;font-weight:500}
+
+  .principles{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:24px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15.5px}
+
+  .project{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+  .project:last-child{border-bottom:1px solid var(--line)}
+  .project .num{font-family:var(--mono);color:var(--accent);font-size:15px;padding-top:4px}
+  .project h3{font-size:21px;margin-bottom:6px}
+  .project p{color:var(--muted);margin-bottom:10px}
+  .chips span{display:inline-block;font-family:var(--mono);font-size:12.5px;border:1px solid var(--line);color:#a9c0ca;padding:3px 9px;border-radius:3px;margin:0 6px 6px 0}
+
+  table{width:100%;border-collapse:collapse;font-size:15.5px}
+  th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-family:var(--mono);font-size:13px;color:var(--muted);font-weight:400}
+  td:first-child{font-weight:500}
+  td:last-child{color:var(--muted);white-space:nowrap}
+
+  .langs{display:flex;flex-wrap:wrap;gap:12px}
+  .langs div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 18px}
+  .langs b{display:block} .langs span{color:var(--muted);font-size:14px}
+
+  .contact{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:44px;text-align:center}
+  .contact p{color:var(--muted);max-width:560px;margin:0 auto 26px}
+  footer{padding:36px 0;text-align:center;color:var(--muted);font-family:var(--mono);font-size:13px;border-top:1px solid var(--line)}
+
+  [data-es]{display:none} body.es [data-en]{display:none} body.es [data-es]{display:revert}
+  @media(max-width:720px){
+    .stats{grid-template-columns:repeat(2,1fr)} .principles{grid-template-columns:1fr}
+    nav .links a{display:none} .project{grid-template-columns:1fr;gap:4px} td:last-child{white-space:normal}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <span class="brand">germán.león</span>
+  <div class="links">
+    <a href="#story"><span data-en>Story</span><span data-es>Historia</span></a>
+    <a href="#projects"><span data-en>Projects</span><span data-es>Proyectos</span></a>
+    <a href="#certs"><span data-en>Certifications</span><span data-es>Certificaciones</span></a>
+    <a href="#contact"><span data-en>Contact</span><span data-es>Contacto</span></a>
+    <button class="lang" onclick="document.body.classList.toggle('es')"><span data-en>ES</span><span data-es>EN</span></button>
+  </div>
+</div></nav>
+
+<div class="wrap">
+
+<header>
+  <div class="tag" title="My name, labeled the way I label hospital cabling">GERMAN-GDS01-SW01-01PS-J01</div>
+  <h1 data-en>I build the networks that keep <em>hospitals in southern Peru</em> connected.</h1>
+  <h1 data-es>Construyo las redes que mantienen conectados a los <em>hospitales del sur del Perú</em>.</h1>
+  <p class="lead" data-en>Network & Communications Engineer from Arequipa. Cybersecurity, structured cabling and satellite connectivity, done to standard and documented so the next person doesn't suffer.</p>
+  <p class="lead" data-es>Ingeniero de Redes y Comunicaciones de Arequipa. Ciberseguridad, cableado estructurado y conectividad satelital, hechos según norma y documentados para que el siguiente técnico no sufra.</p>
+  <div class="btns">
+    <a class="btn-main" href="#projects"><span data-en>See my work</span><span data-es>Ver mi trabajo</span></a>
+    <a class="btn-ghost" href="https://github.com/germancillo19/german_leon">GitHub</a>
+    <a class="btn-ghost" href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>5</b><span data-en>public hospitals</span><span data-es>hospitales públicos</span></div>
+  <div class="stat"><b>144</b><span data-en>health posts audited</span><span data-es>postas auditadas</span></div>
+  <div class="stat"><b>~5</b><span data-en>years in the field</span><span data-es>años en campo</span></div>
+  <div class="stat"><b>5</b><span data-en>languages</span><span data-es>idiomas</span></div>
+</div>
+
+<section id="story" class="story">
+  <div class="eyebrow">01 / <span data-en>story</span><span data-es>historia</span></div>
+  <h2 data-en>The part of IT nobody sees</h2><h2 data-es>La parte de TI que nadie ve</h2>
+  <div data-en>
+    <p>I studied Network and Communications Administration at TECSUP Arequipa. For about five years I've done the work behind every "the internet is working again": pulling cable, configuring firewalls, labeling patch panels and writing the reports that get projects approved.</p>
+    <p>Today I work with AJM Ingenieros on the digital transformation of public healthcare in the Ica region. When an emergency room loses its network, patients wait. That's why I take documentation and standards so seriously.</p>
+    <p>I also founded <b>Mercurio Servicios Integrales</b>, my own consultancy, to bring connectivity and security to companies far from big cities. And I teach English part-time. Teaching taught me that if I can't explain a network in two minutes, I don't understand it well enough yet.</p>
+  </div>
+  <div data-es>
+    <p>Estudié Administración de Redes y Comunicaciones en TECSUP Arequipa. Llevo unos cinco años haciendo el trabajo detrás de cada "ya volvió el internet": tender cable, configurar firewalls, etiquetar patch panels y redactar los informes con los que se aprueban los proyectos.</p>
+    <p>Hoy trabajo con AJM Ingenieros en la transformación digital de la salud pública en la región Ica. Cuando una emergencia se queda sin red, los pacientes esperan. Por eso me tomo tan en serio la documentación y las normas.</p>
+    <p>También fundé <b>Mercurio Servicios Integrales</b>, mi propia consultora, para llevar conectividad y seguridad a empresas lejos de las grandes ciudades. Y enseño inglés a tiempo parcial. Enseñar me hizo ver que si no puedo explicar una red en dos minutos, todavía no la entiendo bien.</p>
+  </div>
+  <div class="quote" data-en>"If it isn't documented, it isn't finished."</div>
+  <div class="quote" data-es>"Si no está documentado, no está terminado."</div>
+
+  <div class="principles">
+    <div class="card"><h3>📏 <span data-en>Standards first</span><span data-es>Primero la norma</span></h3><p data-en>TIA-568, TIA-606-B, TIA-942, NTP 339.100, MINSA. They're what keeps a network maintainable for years.</p><p data-es>TIA-568, TIA-606-B, TIA-942, NTP 339.100, MINSA. Son lo que permite mantener una red durante años.</p></div>
+    <div class="card"><h3>🏷️ <span data-en>Every cable has a name</span><span data-es>Cada cable tiene nombre</span></h3><p data-en>One labeling scheme across five hospitals. Any technician can find any port.</p><p data-es>Un solo esquema de etiquetado para cinco hospitales. Cualquier técnico encuentra cualquier puerto.</p></div>
+    <div class="card"><h3>🤖 <span data-en>Automate the boring parts</span><span data-es>Automatizar lo repetitivo</span></h3><p data-en>If I do it twice in Excel, the third time it's a Python script.</p><p data-es>Si lo hago dos veces en Excel, la tercera es un script en Python.</p></div>
+    <div class="card"><h3>🗣️ <span data-en>Explain it simply</span><span data-es>Explicarlo simple</span></h3><p data-en>Directors and reviewers should understand exactly what they're approving.</p><p data-es>Directores y revisores deben entender exactamente lo que aprueban.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="eyebrow">02 / <span data-en>projects</span><span data-es>proyectos</span></div>
+  <h2 data-en>What I've built</h2><h2 data-es>Lo que he construido</h2>
+
+  <div class="project"><div class="num">01</div><div>
+    <h3><a href="https://github.com/germancillo19/german_leon/tree/main/projects/01-gore-ica-hospital-networks" data-en>Ica Region Hospital Networks</a><a href="https://github.com/germancillo19/german_leon/tree/main/projects/01-gore-ica-hospital-networks" data-es>Redes hospitalarias región Ica</a></h3>
+    <p data-en>Telecom infrastructure for 5 public hospitals and 144 health posts: CAT6A cabling, Huawei Wi-Fi, a connectivity audit with a KPI dashboard, a budget review across hospitals and formal reporting to the regional government.</p>
+    <p data-es>Infraestructura de telecomunicaciones para 5 hospitales y 144 postas: cableado CAT6A, Wi-Fi Huawei, auditoría de conectividad con dashboard de KPI, revisión de presupuestos entre hospitales e informes formales al gobierno regional.</p>
+    <div class="chips"><span>CAT6A</span><span>Huawei AirEngine</span><span>Zabbix</span><span>Excel dashboards</span><span>OSCE</span></div>
+  </div></div>
+
+  <div class="project"><div class="num">02</div><div>
+    <h3><a href="https://github.com/germancillo19/german_leon/tree/main/projects/02-structured-cabling-labeling" data-en>Hospital Cabling Labeling System</a><a href="https://github.com/germancillo19/german_leon/tree/main/projects/02-structured-cabling-labeling" data-es>Etiquetado de cableado hospitalario</a></h3>
+    <p data-en>One TIA-606-B labeling scheme used across five hospitals, with a workbook for each hospital and labels on both ends of every link.</p>
+    <p data-es>Un esquema de etiquetado TIA-606-B usado en cinco hospitales, con un libro por hospital y etiquetas en ambos extremos de cada enlace.</p>
+    <div class="chips"><span>TIA-606-B</span><span>ANSI/TIA-568-C.2</span><span>NTP 339.100</span></div>
+  </div></div>
+
+  <div class="project"><div class="num">03</div><div>
+    <h3><a href="https://github.com/germancillo19/german_leon/tree/main/projects/03-starlink-connectivity-studies" data-en>Starlink for Industrial Plants</a><a href="https://github.com/germancillo19/german_leon/tree/main/projects/03-starlink-connectivity-studies" data-es>Starlink para plantas industriales</a></h3>
+    <p data-en>Satellite connectivity studies and cabling budgets for two concrete plants in Cusco, delivered by my own company as one document ready to approve.</p>
+    <p data-es>Estudios de conectividad satelital y presupuestos de cableado para dos plantas de concreto en Cusco, entregados por mi propia empresa en un solo documento listo para aprobar.</p>
+    <div class="chips"><span>Starlink</span><span>Site survey</span><span>CAT6A</span><span>Mercurio</span></div>
+  </div></div>
+
+  <div class="project"><div class="num">04</div><div>
+    <h3><a href="https://github.com/germancillo19/german_leon/tree/main/projects/04-managed-soc-plan" data-en>Managed SOC Plan</a><a href="https://github.com/germancillo19/german_leon/tree/main/projects/04-managed-soc-plan" data-es>Plan de SOC gestionado</a></h3>
+    <p data-en>My plan for a regional cybersecurity operations center serving healthcare, agro-export and mining in southern Peru.</p>
+    <p data-es>Mi plan para un centro regional de operaciones de ciberseguridad para salud, agroexportación y minería en el sur del Perú.</p>
+    <div class="chips"><span>SOC</span><span>FortiGate</span><span>Incident response</span></div>
+  </div></div>
+
+  <div class="project"><div class="num">🛠</div><div>
+    <h3><a href="https://github.com/germancillo19/german_leon/tree/main/tools/cable-label-generator" data-en>Cable Label Generator (Python)</a><a href="https://github.com/germancillo19/german_leon/tree/main/tools/cable-label-generator" data-es>Generador de etiquetas (Python)</a></h3>
+    <p data-en>A small tool I wrote to generate and validate hundreds of labels from a CSV and catch duplicates before they reach the field.</p>
+    <p data-es>Una herramienta que escribí para generar y validar cientos de etiquetas desde un CSV y detectar duplicados antes de que lleguen a obra.</p>
+    <div class="chips"><span>Python</span><span>Automation</span></div>
+  </div></div>
+  <div class="project"><div class="num">🔐</div><div>
+    <h3><a href="https://github.com/germancillo19/german_leon/tree/main/labs/google-cybersecurity" data-en>Cybersecurity Labs</a><a href="https://github.com/germancillo19/german_leon/tree/main/labs/google-cybersecurity" data-es>Laboratorios de ciberseguridad</a></h3>
+    <p data-en>20+ hands-on labs from the Google Cybersecurity Certificate: SYN flood analysis, a NIST CSF audit, incident handling, SQL log investigation and Python automation.</p>
+    <p data-es>Más de 20 laboratorios del certificado Google Cybersecurity: análisis de SYN flood, auditoría con NIST CSF, gestión de incidentes, investigación de logs con SQL y automatización con Python.</p>
+    <div class="chips"><span>NIST CSF</span><span>SQL</span><span>Python</span><span>Incident response</span></div>
+  </div></div>
+</section>
+
+<section id="certs">
+  <div class="eyebrow">03 / <span data-en>certifications</span><span data-es>certificaciones</span></div>
+  <h2 data-en>What I've studied</h2><h2 data-es>Lo que he estudiado</h2>
+  <table>
+    <tr><th data-en>CERTIFICATION</th><th data-es>CERTIFICACIÓN</th><th data-en>ISSUER / DATE</th><th data-es>EMISOR / FECHA</th></tr>
+    <tr><td>Project Management Specialization, PMBOK® 8th Ed. (120 h, 19/20)</td><td>CIP CD Pasco / Netcram · Oct 2026</td></tr>
+    <tr><td>Fortinet FortiGate Administrator (NSE 4)</td><td>Fortinet</td></tr>
+    <tr><td>Fortinet Certified Fundamentals in Cybersecurity</td><td>Fortinet</td></tr>
+    <tr><td>Google Cybersecurity Certificate</td><td>Google</td></tr>
+    <tr><td>CCNAv7: Introduction to Networks</td><td>Cisco · Aug 2021</td></tr>
+    <tr><td>Google IT Support Professional Certificate</td><td>Google</td></tr>
+    <tr><td>Google AI Essentials</td><td>Google</td></tr>
+    <tr><td>PCAP: Programming Essentials in Python</td><td>Cisco / Python Institute · Feb 2021</td></tr>
+    <tr><td>Get Connected</td><td>Cisco · Dec 2020</td></tr>
+    <tr><td>IT Essentials: PC Hardware and Software</td><td>Cisco · Aug 2020</td></tr>
+    <tr><td>Introduction to Cybersecurity</td><td>Cisco · Jul 2020</td></tr>
+    <tr><td>Introduction to IoT</td><td>Cisco · Jun 2020</td></tr>
+    <tr><td>TEFL: Teaching English as a Foreign Language</td><td>Bilingual English–Spanish</td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="eyebrow">04 / <span data-en>languages</span><span data-es>idiomas</span></div>
+  <h2 data-en>I speak your language</h2><h2 data-es>Hablo tu idioma</h2>
+  <div class="langs">
+    <div><b>🇬🇧 English</b><span data-en>Native</span><span data-es>Nativo</span></div>
+    <div><b>🇵🇪 Español</b><span data-en>Native</span><span data-es>Nativo</span></div>
+    <div><b>🇧🇷 Português</b><span data-en>Advanced</span><span data-es>Avanzado</span></div>
+    <div><b>🇮🇹 Italiano</b><span data-en>Intermediate</span><span data-es>Intermedio</span></div>
+    <div><b>🇩🇪 Deutsch</b><span data-en>Intermediate</span><span data-es>Intermedio</span></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <div class="eyebrow">05 / <span data-en>contact</span><span data-es>contacto</span></div>
+    <h2 data-en>Let's work together</h2><h2 data-es>Trabajemos juntos</h2>
+    <p data-en>I'm open to roles in networking & telecom, cybersecurity, ICT projects and bilingual IT support, remote or on-site in southern Peru.</p>
+    <p data-es>Busco puestos en redes y telecomunicaciones, ciberseguridad, proyectos TIC y soporte TI bilingüe, en remoto o presencial en el sur del Perú.</p>
+    <div class="btns">
+      <a class="btn-main" href="mailto:YOUR-EMAIL@example.com"><span data-en>Write me</span><span data-es>Escríbeme</span></a>
+      <a class="btn-ghost" href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<footer><span data-en>"Good networks are invisible. That's the goal."</span><span data-es>"Las buenas redes no se notan. Ese es el objetivo."</span> · Germán León Galdos · Arequipa, Peru</footer>
+
+</body>
+</html>
